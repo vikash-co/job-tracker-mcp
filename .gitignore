@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.coverage
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# Real trackers hold personal data: never commit them.
+*.xlsx
+*_backups/
+.*.lock
